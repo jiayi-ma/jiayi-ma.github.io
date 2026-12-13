@@ -1,7 +1,7 @@
 {
   "source": "https://sites.google.com/site/jiayima2013/jiayi-ma-%E9%A9%AC%E4%BD%B3%E4%B9%89-professor/publications",
   "selectedSource": "https://sites.google.com/site/jiayima2013/jiayi-ma-%E9%A9%AC%E4%BD%B3%E4%B9%89-professor",
-  "syncedAt": "2026-12-13T04:31:08Z",
+  "syncedAt": "2026-12-13T21:43:48Z",
   "selectedTitles": [
     "Towards Heterogeneous-Degradation-Robust Image Fusion with Controllable Generative Modulation",
     "GText-IF: Leveraging Text-Driven Semantics for Degradation-Aware Image Fusion",
@@ -2077,7 +2077,7 @@
       "paperSource": "crossref",
       "code": "https://github.com/Linfeng-Tang/DIVFusion",
       "codeSource": "verified-excel",
-      "citations": 673,
+      "citations": 680,
       "esiHighlyCited": true,
       "esiHot": true
     },
@@ -2394,7 +2394,7 @@
       "paperSource": "crossref",
       "code": "https://github.com/Linfeng-Tang/SwinFusion",
       "codeSource": "verified-excel",
-      "citations": 1923,
+      "citations": 1942,
       "esiHighlyCited": true,
       "esiHot": true
     },
@@ -2406,7 +2406,7 @@
       "paperSource": "crossref",
       "code": "https://github.com/Linfeng-Tang/PIAFusion",
       "codeSource": "verified-excel",
-      "citations": 1568,
+      "citations": 1582,
       "esiHighlyCited": true,
       "esiHot": true
     },
@@ -2479,7 +2479,7 @@
       "paperSource": "crossref",
       "code": "https://github.com/Linfeng-Tang/SeAFusion",
       "codeSource": "verified-excel",
-      "citations": 1414,
+      "citations": 1425,
       "esiHighlyCited": true,
       "esiHot": true
     },
@@ -2771,7 +2771,7 @@
       "paperSource": "crossref",
       "code": "https://github.com/hanna-xu/U2Fusion",
       "codeSource": "verified-excel",
-      "citations": 2951,
+      "citations": 2972,
       "esiHighlyCited": true,
       "esiHot": true
     },
@@ -2788,7 +2788,7 @@
       "links": [],
       "paper": "https://linkinghub.elsevier.com/retrieve/pii/S1566253521001342",
       "paperSource": "crossref",
-      "citations": 1036,
+      "citations": 1043,
       "esiHighlyCited": true,
       "esiHot": true
     },
@@ -2843,7 +2843,7 @@
       "paperSource": "crossref",
       "code": "https://github.com/HaoZhang1018/SDNet",
       "codeSource": "verified-excel",
-      "citations": 900,
+      "citations": 905,
       "esiHighlyCited": true
     },
     {
@@ -2893,7 +2893,7 @@
       "links": [],
       "paper": "https://linkinghub.elsevier.com/retrieve/pii/S156625352100035X",
       "paperSource": "crossref",
-      "citations": 679,
+      "citations": 683,
       "esiHighlyCited": true,
       "esiHot": true
     },
@@ -3034,7 +3034,7 @@
       "paperSource": "crossref",
       "code": "https://github.com/Linfeng-Tang/STDFusionNet",
       "codeSource": "github-title-search",
-      "citations": 746,
+      "citations": 747,
       "esiHighlyCited": true
     },
     {
@@ -3071,7 +3071,7 @@
       "paperSource": "crossref",
       "code": "https://github.com/zhangyhuaee/KinD_plus",
       "codeSource": "github-title-search",
-      "citations": 1308,
+      "citations": 1322,
       "esiHighlyCited": true
     },
     {
@@ -3181,7 +3181,7 @@
       "paperSource": "crossref",
       "code": "https://github.com/HaoZhang1018/GANMcC",
       "codeSource": "verified-excel",
-      "citations": 957,
+      "citations": 963,
       "esiHighlyCited": true
     },
     {
@@ -3192,7 +3192,7 @@
       "paperSource": "crossref",
       "code": "https://github.com/H-xie/Trans-ImageMatchingSurvey",
       "codeSource": "github-title-search",
-      "citations": 1298,
+      "citations": 1301,
       "esiHighlyCited": true,
       "esiHot": true
     },
@@ -3390,7 +3390,7 @@
       "paperSource": "crossref",
       "code": "https://github.com/hanna-xu/DDcGAN",
       "codeSource": "verified-excel",
-      "citations": 1629,
+      "citations": 1633,
       "esiHighlyCited": true
     },
     {
@@ -3408,7 +3408,7 @@
       "paperSource": "crossref",
       "code": "https://github.com/hanna-xu/FusionDN",
       "codeSource": "verified-excel",
-      "citations": 839
+      "citations": 844
     },
     {
       "year": "2020",
@@ -3418,7 +3418,7 @@
       "paperSource": "crossref",
       "code": "https://github.com/HaoZhang1018/PMGI_AAAI2020",
       "codeSource": "verified-excel",
-      "citations": 838
+      "citations": 839
     },
     {
       "year": "2020",
@@ -3550,7 +3550,7 @@
       "paperSource": "crossref",
       "code": "https://github.com/jiayi-ma/FusionGAN",
       "codeSource": "github-title-search",
-      "citations": 2881,
+      "citations": 2891,
       "esiHighlyCited": true,
       "esiHot": true
     },
@@ -3673,7 +3673,7 @@
       "paperSource": "crossref",
       "code": "https://github.com/JorgeFCS/Image-fusion-GAN",
       "codeSource": "github-title-search",
-      "citations": 2254,
+      "citations": 2260,
       "esiHighlyCited": true,
       "esiHot": true
     },
@@ -4055,7 +4055,7 @@
       "paperSource": "crossref",
       "code": "https://github.com/jiayi-ma/GTF",
       "codeSource": "github-title-search",
-      "citations": 1352,
+      "citations": 1353,
       "esiHighlyCited": true,
       "esiHot": true
     },
@@ -4383,5 +4383,6 @@
       "paper": "http://proceedings.spiedigitallibrary.org/proceeding.aspx?doi=10.1117/12.903301",
       "paperSource": "crossref"
     }
-  ]
+  ],
+  "citationSyncedAt": "2026-12-13T21:44:55Z"
 }
