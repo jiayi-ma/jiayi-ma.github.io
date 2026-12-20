@@ -1,7 +1,7 @@
 {
   "source": "https://sites.google.com/site/jiayima2013/jiayi-ma-%E9%A9%AC%E4%BD%B3%E4%B9%89-professor/publications",
   "selectedSource": "https://sites.google.com/site/jiayima2013/jiayi-ma-%E9%A9%AC%E4%BD%B3%E4%B9%89-professor",
-  "syncedAt": "2026-12-20T05:07:47Z",
+  "syncedAt": "2026-12-20T12:25:12Z",
   "selectedTitles": [
     "Win-Win Fusion: Multi-Modal Image Fusion with Visual-Semantic Collaboration",
     "Towards Heterogeneous-Degradation-Robust Image Fusion with Controllable Generative Modulation",
@@ -105,14 +105,12 @@
     {
       "year": "2027",
       "citation": "Jiajun Le, Yifan Lu, Zizhuo Li, Lei Cao, Junjun Jiang, and Jiayi Ma*. \"UltraMatch: Transport Path Routing for Ultra-Fast and Memory-Efficient Image Matching\", in Proceedings of the International Conference on Learning Representations (ICLR), Apr. 2027.",
-      "links": [],
-      "paperChecked": true
+      "links": []
     },
     {
       "year": "2027",
       "citation": "Zizhuo Li, Yifan Lu, Jiajun Le, Xingyu Jiang, Linfeng Tang, Hao Zhang, and Jiayi Ma*. \"Matched, but Where? Query-Conditioned Point Prediction for 3DGS-based Visual Localization\", in Proceedings of the International Conference on Learning Representations (ICLR), Apr. 2027.",
-      "links": [],
-      "paperChecked": true
+      "links": []
     },
     {
       "year": "2027",
@@ -423,11 +421,10 @@
       "year": "2026",
       "citation": "Hebaixu Wang, Jing Zhang, Haoyang Chen, Haonan Guo, Di Wang, Jiayi Ma*, and Bo Du. \"Residual Diffusion Bridge Model for Image Restoration\", in Proceedings of the IEEE Conference on Computer Vision and Pattern Recognition (CVPR), pp. 8375-8386, Jun. 2026. (Highlight)",
       "links": [],
-      "code": "https://github.com/MiliLab/RDBM",
-      "codeSource": "github-title-search",
-      "paperChecked": true,
       "paper": "https://ieeexplore.ieee.org/document/11785647/",
-      "paperSource": "crossref"
+      "paperSource": "crossref",
+      "code": "https://github.com/MiliLab/RDBM",
+      "codeSource": "github-title-search"
     },
     {
       "year": "2026",
@@ -961,7 +958,8 @@
     {
       "year": "2025",
       "citation": "Bin Sun, Hang You, Wenbo Li, Xiangrui Liu, and Jiayi Ma. \"Dual-band payload image fusion and its application in low-altitude remote sensing\", Acta Aeronautica et Astronautica Sinica (航空学报), 46(15), pp. 331343, Aug. 2025.",
-      "links": []
+      "links": [],
+      "paperChecked": true
     },
     {
       "year": "2025",
@@ -1032,7 +1030,8 @@
     {
       "year": "2025",
       "citation": "Jiayi Ma, Xinyu Xiang, Qinglong Yan, Hao Zhang, Jun Huang, and Yong Ma. \"Patch-based Adversarial Example Generation Method for Multi-spectral Object Tracking\", Journal of Electronics & Information Technology (电子与信息学报), 47(6), pp. 1623-1632, Jun. 2025.",
-      "links": []
+      "links": [],
+      "paperChecked": true
     },
     {
       "year": "2025",
@@ -1153,7 +1152,8 @@
     {
       "year": "2025",
       "citation": "Meng Yang, Jun Chen, Xin Tian, Longsheng Wei, and Jiayi Ma. \"VRTNet: Vector Rectiﬁer Transformer for Two-View Correspondence Learning\", IEEE Transactions on Multimedia, 27, pp. 515-530, Feb. 2025.",
-      "links": []
+      "links": [],
+      "paperChecked": true
     },
     {
       "year": "2025",
