@@ -1,7 +1,7 @@
 {
   "source": "https://sites.google.com/site/jiayima2013/jiayi-ma-%E9%A9%AC%E4%BD%B3%E4%B9%89-professor/publications",
   "selectedSource": "https://sites.google.com/site/jiayima2013/jiayi-ma-%E9%A9%AC%E4%BD%B3%E4%B9%89-professor",
-  "syncedAt": "2026-12-25T13:54:30Z",
+  "syncedAt": "2026-12-25T22:58:41Z",
   "selectedTitles": [
     "Win-Win Fusion: Multi-Modal Image Fusion with Visual-Semantic Collaboration",
     "Towards Heterogeneous-Degradation-Robust Image Fusion with Controllable Generative Modulation",
@@ -920,7 +920,9 @@
       "citation": "Pengwei Liang, Junjun Jiang, Qing Ma, Chenyang Wang, Xianming Liu, and Jiayi Ma. \"FusionINV: A Diffusion-Based Approach for Multimodal Image Fusion\", IEEE Transactions on Image Processing, 34, pp. 5355-5368, Aug. 2025.",
       "links": [],
       "paper": "https://ieeexplore.ieee.org/document/11114795/",
-      "paperSource": "crossref"
+      "paperSource": "crossref",
+      "code": "https://github.com/erfect2020/FusionINV",
+      "codeSource": "paper-abstract"
     },
     {
       "year": "2025",
